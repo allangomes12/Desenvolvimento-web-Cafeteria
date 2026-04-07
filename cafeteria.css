@@ -1,0 +1,95 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #070b11, #243b55);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Archivo Black', sans-serif;
+}
+header{
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+header h1{
+    color: #e0e0e0;
+    font-size: clamp(30px, 3.676vw, 60px)/*50px*/;
+    font-family: 'Montserrat', sans-serif;
+    overflow: hidden;
+    border-right: 2px solid #bfbfbf;
+    white-space: nowrap;
+    animation: typing 4s steps(10) infinite,
+           blink 0.7s infinite;
+}
+@keyframes typing {
+  0%   { width: 0 }
+  40%  { width: 15ch }  /* terminou de digitar */
+  60%  { width: 15ch }  /* PAUSA */
+  100% { width: 0 }     /* apaga */
+}
+header img{
+    height: 90px;
+    width: 90px;
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    background-color: rgba(0,0,0,0.3);
+    padding: 10px;
+    border-radius: 14px;
+}
+/*-------------------------------------------------------------------------------*/
+/*-------------------------------------------------------------------------------*/
+/*-------------------------------------------------------------------------------*/
+nav{
+    height:fit-content;
+    padding-top: 1px;
+    padding-bottom: 1px;
+}
+nav .cafezes{
+    display: flex;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: #1f4550;
+    width: fit-content;
+    border-top-right-radius: 14px;
+    border-bottom-right-radius: 14px;
+    border: 1px #ff6b6b solid;
+    border-left: 0px;
+    transition: 0.3s;
+}
+nav .cafezes:hover{
+    padding: 30px;
+    font-size: 17px;
+}
+nav .cafezes .especificacoes{
+    padding-left: 20px;
+}
+nav .cafezes .especificacoes h1{
+    color: #f5f5f5;
+    position: relative;
+}
+nav .cafezes .especificacoes h1::after{
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 2px;
+    left: 0;
+    bottom: -3px;
+    background-color: #3a7bd5;
+}
+nav .cafezes .especificacoes p{
+    color: #b0b0b0;
+    margin-top: 10px    ;
+}
+nav img{
+    height: 150px;
+    width: 150px;
+    border-radius: 2px;
+}
